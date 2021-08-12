@@ -35,7 +35,7 @@ make install
 
 When the user installs Speaking Eye with `pip install`, it copies its `.desktop` file into ```~/.local/share/applications``` and adds icon into ```~/.local/share/icons/hicolor/scalable/apps```. So further adding (with first run) `.desktop` file into ```~/.local/config/autostart``` leads to auto start activation.
 
-In dev installation we skip these steps. Thus, [config](https://github.com/alena-bartosh/speaking-eye/blob/master/src/speaking_eye/config/config.yaml) should be changed a little. It is also a good opportunity to customize it for yourself 🙃.
+In dev installation we skip these steps. Thus, [config](https://github.com/alena-bartosh/speaking-eye/blob/master/src/speaking_eye/config/config.yaml) should be changed a little. It is also a good opportunity to customize it for yourself. :upside_down_face:
 
 ```
 autostart: false  # please change true to false to prevent copying errors
